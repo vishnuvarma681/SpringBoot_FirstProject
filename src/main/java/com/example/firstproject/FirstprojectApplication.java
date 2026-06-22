@@ -11,7 +11,7 @@ public class FirstprojectApplication {
 
 	public static void main(String[] args) {
        ApplicationContext context = SpringApplication.run(FirstprojectApplication.class, args);
-        laptop lapt = context.getBean(laptop.class);
-        lapt.build();
+        dev d = context.getBean(dev.class);
+        d.compile();
 	}
 }
