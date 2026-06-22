@@ -11,6 +11,7 @@ import java.awt.font.LayoutPath;
 public class dev {
 
     @Autowired
+            @Qualifier("desktop")
     computer comp;
 
     public void compile(){
